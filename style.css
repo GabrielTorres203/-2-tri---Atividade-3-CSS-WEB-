@@ -1,10 +1,38 @@
-.quadrado-vermelho{
-    box-sizing: border-box;
+/* style.css */
+
+body{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-top: 30px;
 }
 
 .quadrado-vermelho{
-width: 300px;
-padding: 20px;
-border: 5px solid black;
-box-sizing: border-box;
+    background-color: red;
+    padding: 50px;
+}
+
+.retangulo-verde{
+    background-color: green;
+    padding: 40px 100px;
+}
+
+.retangulo-roxo{
+    background-color: purple;
+    padding: 100px 40px;
+}
+
+.retangulo{
+    background-color: gray;
+    padding: 40px 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quadrado-interno{
+    background-color: blue;
+    padding: 30px;
 }
